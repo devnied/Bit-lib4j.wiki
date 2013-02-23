@@ -14,5 +14,5 @@ This class provided some static methods to convert byte array to String an Strin
 **Convert String to byte array**
 ```java
     String bytes = "04 12 34";
-    byte[] array = BytesUtils. fromString(bytes)
+    byte[] array = BytesUtils.fromString(bytes)
 ```

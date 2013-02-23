@@ -1,1 +1,0 @@
-This class provided some static methods to convert byte array to String an String to byte array.

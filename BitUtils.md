@@ -23,7 +23,7 @@ Parameters of all methods are not checked.
 ```
 
 **Others methods**
-
+```java
 * boolean getNextBoolean()
 * byte[] getNextByte(final int pSize)
 * Date getNextDate(final int pSize, final String pPattern)
@@ -41,3 +41,4 @@ Parameters of all methods are not checked.
 * setNextHexaString(final String pValue, final int pLenght)
 * setNextInteger(final int pValue, final int pLenght)
 * setNextString(final String pValue)
+```

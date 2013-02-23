@@ -1,0 +1,1 @@
+This class provided methods to write Integer, String, boolean, byte array with a custom size for these Java types.

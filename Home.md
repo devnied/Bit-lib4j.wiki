@@ -1,1 +1,0 @@
-Welcome to the Bit-lib4J wiki!

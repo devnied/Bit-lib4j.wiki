@@ -1,7 +1,7 @@
 Welcome to the Bit-lib4J wiki!
 
 ## Documentation by Class
-### [ByteUtils](https://github.com/devnied/Bit-lib4j/wiki/ByteUtils)
+### [BytesUtils](https://github.com/devnied/Bit-lib4j/wiki/BytesUtils)
 This class provided some static methods to convert byte array to String an String to byte array.
 
 ### [BitUtils](https://github.com/devnied/Bit-lib4j/wiki/BitUtils)

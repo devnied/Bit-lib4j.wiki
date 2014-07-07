@@ -11,16 +11,14 @@ This class provided static methods to convert byte array to String, String to by
     // display "203040"
 ```
 
-**Convert String to byte array**
-
+**Convert String to byte array**<br/>
 Each byte must have two hex digits.
 ```java
     String bytes = "04 12 34";
     byte[] array = BytesUtils.fromString(bytes);
 ```
 
-**Convert Int/Integer to byte array**
-
+**Convert Int/Integer to byte array**<br/>
 Return an array of 4 bytes
 ```java
     int val = 1;

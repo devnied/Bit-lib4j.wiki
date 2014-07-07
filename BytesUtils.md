@@ -22,5 +22,12 @@ Each byte must have two hex digits.
 Return an array of 4 bytes
 ```java
     int val = 1;
-    byte[] array = BytesUtils.byteArrayToInt(val); // return [0x00,0x00,0x00,0x01]
+    byte[] array = BytesUtils.toByteArray(val); // return [0x00,0x00,0x00,0x01]
+```
+
+**Convert byte array to int**<br/>
+```java
+    byte[] array = new byte[]{0x01,0x00};
+    int val = BytesUtils.byteArrayToInt(array); // return 256
+    int val = BytesUtils.byteArrayToInt(array,0,1); // return 1  
 ```

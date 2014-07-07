@@ -1,4 +1,4 @@
-This class provided some static methods to convert byte array to String an String to byte array.
+This class provided static methods to convert byte array to String, String to byte array, int to byte array, byte array to binary representation.
 
 **Convert byte array to String**
 ```java
@@ -12,7 +12,15 @@ This class provided some static methods to convert byte array to String an Strin
 ```
 
 **Convert String to byte array**
+Each byte must have two hex digits.
 ```java
     String bytes = "04 12 34";
-    byte[] array = BytesUtils.fromString(bytes)
+    byte[] array = BytesUtils.fromString(bytes);
+```
+
+**Convert Int/Integer to byte array**
+Return an array of 4 bytes
+```java
+    int val = 1;
+    byte[] array = BytesUtils.byteArrayToInt(val); // return [0x00,0x00,0x00,0x01]
 ```

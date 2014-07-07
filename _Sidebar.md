@@ -1,5 +1,5 @@
-[Home](https://github.com/devnied/Bit-lib4j/wiki)
-***
-<u>Classes:</u>
+#### [Home](https://github.com/devnied/Bit-lib4j/wiki)
+
+**Classes:**
 * [BytesUtils](https://github.com/devnied/Bit-lib4j/wiki/BytesUtils)
 * [BitUtils](https://github.com/devnied/Bit-lib4j/wiki/BitUtils)

@@ -12,6 +12,7 @@ This class provided static methods to convert byte array to String, String to by
 ```
 
 **Convert String to byte array**
+
 Each byte must have two hex digits.
 ```java
     String bytes = "04 12 34";
@@ -19,6 +20,7 @@ Each byte must have two hex digits.
 ```
 
 **Convert Int/Integer to byte array**
+
 Return an array of 4 bytes
 ```java
     int val = 1;

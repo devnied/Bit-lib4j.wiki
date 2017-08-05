@@ -29,9 +29,9 @@ Parameters of all methods are not checked.
     * Date getNextDate(final int pSize, final String pPattern)
     * String getNextHexaString(final int pSize)
     * int getNextInteger(final int pLenght)
-    * int getNextSignedInteger(final int pLength)
+    * int getNextIntegerSigned(final int pLength)
     * long getNextLong(final int pLength)
-    * long getNextSignedLong(final int pLength)
+    * long getNextLongSigned(final int pLength)
     * String getNextString(final int pSize)
     * String getNextString(final int pSize, final Charset pCharset)
 
